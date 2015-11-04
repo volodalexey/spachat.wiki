@@ -2,8 +2,6 @@ Welcome to the spachat wiki!
 
 Roadmap:
 
-- self register "logged in state" in cookie
-
 - Refactor project to ReactJS components. This will help to get rid of separation template/config/controller.
 
 - Refactor project to use webpack
