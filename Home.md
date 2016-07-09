@@ -2,17 +2,9 @@ Welcome to the spachat wiki!
 
 Roadmap:
 
-- Refactor project to ReactJS components. This will help to get rid of separation template/config/controller.
+- Implement re-connection for chat or user in case of abort (implemented only as page visibility API for now)
 
-- Refactor project to use webpack
-
-- Implement functionality to generate links so new or existing user can easily connect to chat or user.
-
-- Implement re-connection for chat or user in case of abort
-
-- Implement re-fetching all messages, that user passed by in offline
-
-- Implement that user can update/delete his own messages
+- Implement re-fetching all messages, that user passed by in offline (implemented only to fetch all messages)
 
 - Implement RSA signing and certificate generation for each user and sever too
 
